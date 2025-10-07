@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Influencer Scout</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Influencer Scout</h1>
+      <p>
+        Enter the profile link and select the influencer's language. The system
+        will check the database for duplicates and log new entries to the
+        spreadsheet.
+      </p>
+      <form id="scoutForm">
+        <label for="profileLink">Profile Link</label>
+        <input
+          type="text"
+          id="profileLink"
+          name="profileLink"
+          placeholder="https://example.com/profile"
+          required
+        />
+
+        <label for="language">Language</label>
+        <select id="language" name="language" required>
+          <option value="">Select a language</option>
+          <option value="Dutch">Dutch</option>
+          <option value="German">German</option>
+          <option value="English">English</option>
+          <option value="Spanish">Spanish</option>
+        </select>
+
+        <button type="submit">Submit</button>
+      </form>
+      <div id="loading" class="loading">Checking database…</div>
+      <div id="result" class="result"></div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
